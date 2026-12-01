@@ -57,11 +57,11 @@ I combine a background in **UX engineering, product design, and engineering lead
 
 #### Latest Posts
 <!-- BLOG-POST-LIST:START -->
+- [A Desire to Write](https://thatalexguy.dev/posts/a-desire-to-write/) *(Nov 29, 2026)*
 - [Balatro on Palm OS](https://thatalexguy.dev/posts/pushing-palm-with-ai/) *(Nov 26, 2026)*
 - [At The Mountains of Madness - Book Review](https://thatalexguy.dev/posts/mountains-of-madness-book-review/) *(Nov 12, 2026)*
 - [Crazy Stats Driven by Bots](https://thatalexguy.dev/posts/crazy-stats-driven-by-bots/) *(Nov 09, 2026)*
 - [Ocarina of Time Remake](https://thatalexguy.dev/posts/ocarina-of-time-remake/) *(Nov 07, 2026)*
-- [Ascension - Book Review](https://thatalexguy.dev/posts/ascension-book-review/) *(Oct 28, 2026)*
 <!-- BLOG-POST-LIST:END -->
 
 *More at [thatalexguy.dev/posts](https://thatalexguy.dev/posts/) · [RSS](https://thatalexguy.dev/feed.xml)*
